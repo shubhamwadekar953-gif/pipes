@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-12 m-4 p-0" *ngFor="let emp of empArray">
+      <div class="card">
+
+
+      <div class="card-header">
+        <h2>
+        {{emp.fName | uppercase}} {{emp.lName | titlecase}} </h2> 
+        
+
+      </div>
+
+      <div class="card-body">
+        <h4>Email: {{emp.email | lowercase}}</h4>
+        <h4>Age: {{emp.age}}</h4>
+        <h5>Department: {{emp.department | titlecase}}</h5>
+        <h5>City: {{emp.city | titlecase}}</h5>
+      </div>
+
+      <div class="card-footer">
+       
+        <h2>Salary: {{emp.salary | currency : 'INR'}}</h2>
+        
+
+      </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="row">
+    <div class="col-md-12">
+     
+      <p class = "alert alert-info">{{title | summary}}</p>
+    </div>
+  </div>
+</div>
